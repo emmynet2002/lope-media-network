@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+lope.sqlite
+lope.sqlite-*
+scoop-data.json
+*.zip
