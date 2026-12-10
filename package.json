@@ -1,0 +1,13 @@
+{
+  "name": "lope-media-network",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LOPE Media Network news aggregation app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
